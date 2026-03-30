@@ -1,0 +1,2 @@
+# checkersgame
+AI PROJECT
